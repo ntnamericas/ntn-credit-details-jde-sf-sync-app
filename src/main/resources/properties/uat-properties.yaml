@@ -15,7 +15,16 @@ salesforce:
   userName: "mulesoftintegration@ntnusa.com.stage"
   consumerKey: "3MVG90M53M443DSGxMju83GNEZS9BiRpKUui8cVi5kw733ps2DwQ9U6zeDmiwPhAb2vKQgm733j9BytSB4mSR"
 
+outlook:
+  BaseURL: 'https://graph.microsoft.com/v1.0'  
+  tokenURL: 'https://login.microsoftonline.com/9180b8ab-ddaa-4d73-b2aa-fbf527b822c0/oauth2/v2.0/token'
+  scopes: 'https://graph.microsoft.com/.default'
+  user: 'donotreply@ntnusa.com'
 
+objectstore:
+  maxEntry: '1'
+  ttl: '3300'
+  expInterval: '3599'
 database:
   host: "129.147.16.139"
   port: "1521"

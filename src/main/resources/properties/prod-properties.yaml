@@ -6,16 +6,28 @@ app:
   version: "1.0.0"
   env: "PROD"
   
+outlook:
+  BaseURL: 'https://graph.microsoft.com/v1.0'  
+  tokenURL: 'https://login.microsoftonline.com/9180b8ab-ddaa-4d73-b2aa-fbf527b822c0/oauth2/v2.0/token'
+  scopes: 'https://graph.microsoft.com/.default'
+  user: 'donotreply@ntnusa.com'
+
+objectstore:
+  maxEntry: '1'
+  ttl: '3300'
+  expInterval: '3599'  
 smtp:
   user: "mulesoftsmtpuser@ntnusa.com"
   host: "smtp.office365.com"
   port: "25"
   to: "ntnmule@prowesssoft.com,donotnoreply@ntnusa.com"
 
-salesforce:
-  userName: "mulesoftintegration@ntnusa.com"
-  consumerKey: "3MVG9zlTNB8o8BA1T1gSt15tI0eCCfz2mZwvXlYeqAG5KoxwJdUTEkV3bZS9B5a4uMLPXa0f9WSU_7stONFky"
-
+sf:
+  authURL: "https://login.salesforce.com/services/Soap/u/56.0"
+  username: "mulesoftintegration@ntnusa.com"
+  tokenEndpoint: "https://ntnconnect.my.salesforce.com/services/oauth2/token"
+  oauth.grant_type: "client_credentials"
+  oauth.scopes: "api, refresh_token, offline_access, client_credentials"
 
 database:
   host: "129.147.16.38"

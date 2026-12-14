@@ -1,4 +1,80 @@
 {
-    "minMuleVersion": "4.6.2",
-    "javaSpecificationVersions": ["17"]
+  "configs": [
+    "credit_detail_impl_flow.xml",
+    "implementation/credit_detail_impl_flow.xml",
+    "implementation/credit_detail-sub-flow.xml",
+    "global_configuration.xml",
+    "global_error_handler.xml",
+    "credit_detail.xml"
+  ],
+  "secureProperties": [],
+  "supportedJavaVersions": [],
+  "redeploymentEnabled": true,
+  "name": "com.ntn:ntn-credit-details-jde-sf-sync-app:1.1.0-rc5",
+  "minMuleVersion": "4.9.0",
+  "requiredProduct": "MULE_EE",
+  "classLoaderModelLoaderDescriptor": {
+    "id": "mule",
+    "attributes": {
+      "exportedPackages": [],
+      "exportedResources": [
+        "application-types.xml",
+        "credit_detail.xml",
+        "credit_detail_impl_flow.xml",
+        "dwl/compositeCreditDetailsTransform.dwl",
+        "dwl/creditDetailsData.dwl",
+        "dwl/technicalError.dwl",
+        "global_configuration.xml",
+        "global_error_handler.xml",
+        "implementation/credit_detail-sub-flow.xml",
+        "implementation/credit_detail_impl_flow.xml",
+        "log4j2.xml",
+        "properties/common.yaml",
+        "properties/dev-properties.yaml",
+        "properties/dev-secure-properties.yaml",
+        "properties/prod-properties.yaml",
+        "properties/prod-secure-properties.yaml",
+        "properties/test-properties.yaml",
+        "properties/uat-properties.yaml",
+        "properties/uat-secure-properties.yaml",
+        "queryScript/sqlScript-creditDetails-dev.dwl",
+        "queryScript/sqlScript-creditDetails-prod.dwl",
+        "queryScript/sqlScript-creditDetails-uat.dwl",
+        "dw/util/Math.dwl",
+        "dw/test/internal/Utils.dwl",
+        "META-INF/dw-extensions.dwl",
+        "dw/System.dwl",
+        "dw/core/Binaries.dwl",
+        "dw/core/Types.dwl",
+        "dw/core/Numbers.dwl",
+        "dw/util/Diff.dwl",
+        "dw/test/Asserts.dwl",
+        "dw/core/URL.dwl",
+        "dw/util/Timer.dwl",
+        "ndjson/dataformat/NDJson.dwl",
+        "dw/core/Dates.dwl",
+        "dw/Crypto.dwl",
+        "dw/extension/DataFormat.dwl",
+        "dw/core/Periods.dwl",
+        "dw/core/Objects.dwl",
+        "dw/util/Coercions.dwl",
+        "dw/core/Arrays.dwl",
+        "dw/util/Tree.dwl",
+        "dw/core/Strings.dwl",
+        "MunitTools.dwl",
+        "dw/module/Multipart.dwl",
+        "dw/Runtime.dwl",
+        "dw/java/internal/Reflection.dwl",
+        "dw/Core.dwl",
+        "dw/util/Values.dwl"
+      ]
+    }
+  },
+  "bundleDescriptorLoader": {
+    "id": "mule",
+    "attributes": {}
+  },
+  "javaSpecificationVersions": [
+    "17"
+  ]
 }

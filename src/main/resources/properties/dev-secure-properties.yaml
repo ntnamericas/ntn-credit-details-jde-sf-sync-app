@@ -1,11 +1,16 @@
 database:
   password: "![uMrGHbWyEL54QEMh+18S/A==]"
+  userName: "![7QqCW9QjsxUigvR2UPZDgw==]"
   
 smtp:
-  password: "![Yk3HBzCPPp5RL3nOfWNzirX1mi98hVMs]"
+  password: "![OEVUB1RAzXUZjFnqchS9G5/7TrXXCDHG]"
     
 salesforce:
   consumerSecret: "![4JCZ/tP9UvTssYat4vq8ASvtVOCdjQXSAA7rCbhwDtp48I03NZJE+6poXrIoW9JabgImZYfzgFuWS4I0TSjPGfEXelO21Gk0]"
   tokenUrl: "![m67Li978SJvXmcejyk2dQCaDoznBT98JHfuKM4pdZ3QWU72AD9AccnqOqxSsT7JlJnIG9IhcFznnbGdL41APekHbJbbH+QM7kZ3CfK1r0fU=]"
   password: "![hRt1ri9KnH5UalfO4hI4Vg==]"
   securityToken: "![1O3V3uqG9wtByGHznFQhsc1Q4BYp3HsPQbnzOU3Ieso=]"
+
+outlook:
+  client_id: "![U13gBD8x24vFufV3KGX8YBv+HgbIQtJkKEiyApL+cR9XDBc71jLO3g==]"      
+  client_secret: "![ORz/BKcKkZwzw9mIC4Asjvqh39+jz680JM2Ax+HvGpBr57wPELBi6X3oOcc58/Mz]"  

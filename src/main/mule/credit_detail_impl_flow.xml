@@ -106,7 +106,9 @@ payload map read( $, 'application/json')]]></ee:set-payload>
 										</ee:message>
 									</ee:transform>
 								<parallel-foreach doc:name="Parallel For Each" doc:id="48e7ae31-868f-4983-8c99-fbce775c52c0" collection="#[payload]" maxConcurrency="10">
-									<salesforce-composite:execute-composite-request doc:name="Execute composite request" doc:id="3c114cd8-7ade-4501-b06d-75fc7cacd24d" config-ref="Salesforce_Composite_Config" />
+									<salesforce-composite:execute-composite-request doc:name="Execute composite request" doc:id="3c114cd8-7ade-4501-b06d-75fc7cacd24d" config-ref="Salesforce_Composite_Config" >
+										<salesforce-composite:request-body ><![CDATA[#[payload1]]]></salesforce-composite:request-body>
+									</salesforce-composite:execute-composite-request>
 									<choice doc:name="" doc:id="d7f15b79-4dfe-4caf-861c-8ca26b526a59">
 								<when expression='#[isEmpty((payload.compositeResponse filter ((item) -&gt; item.referenceId contains "refUpdateCreditDetails") default "").body..message[0])]'>
 									<ee:transform doc:name="Salesforce Response" doc:id="4aca1fbd-8d4b-4f3e-9efe-f096cecb3799">
